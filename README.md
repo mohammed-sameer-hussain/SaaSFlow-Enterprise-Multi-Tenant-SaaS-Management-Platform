@@ -296,16 +296,6 @@ The Compose backend waits for PostgreSQL, applies migrations and starts Gunicorn
 - Configure domain DNS, HTTPS certificates, reverse-proxy limits, secrets management and deployment rollback.
 - Review plan quotas against actual backend enforcement before charging customers. The current plan catalogue is descriptive and does not yet enforce all advertised quota limits.
 
-## Interview preparation: explain the important engineering decisions
-
-1. **Why multi-tenancy?** One deployed application can serve multiple organizations while organization-scoped queries and membership checks prevent cross-tenant access.
-2. **Where is authorization enforced?** In Django API views/serializers and database filters, not only in React navigation or disabled buttons.
-3. **How are roles different?** Owner controls lifecycle, admin manages people and billing, manager manages delivery, member performs assigned work.
-4. **How does invitation acceptance work?** A random UUID token expires after seven days; the authenticated user's normalized email must match the invitation email; membership creation is atomic.
-5. **How do you prevent cross-tenant task assignment?** The selected project and assignee are validated against the current organization before saving.
-6. **How are task updates auditable?** Key mutations create organization activity events; task assignment creates a recipient-specific notification.
-7. **How does billing stay trustworthy?** Checkout is created server-side, webhook signatures are verified, and event IDs are stored to avoid processing the same event twice.
-8. **What would you improve next?** Move tokens to secure cookies, add email verification/password reset/MFA, background jobs, quota enforcement, stronger billing reconciliation and full deployment observability.
 
 ## License
 
