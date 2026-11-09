@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+!.env.compose.example
+.playwright-cli/
+__pycache__/
+*.pyc
+*.sqlite3
+db.sqlite3

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaaSFlow — Multi-Tenant SaaS Workspace Platform</title>
+    <meta name="description" content="Enterprise-ready multi-tenant SaaS workspace and project delivery platform with tenant isolation, RBAC, invitations, task workflows, analytics, and subscription management." />
+    <meta property="og:title" content="SaaSFlow — Multi-Tenant SaaS Workspace Platform" />
+    <meta property="og:description" content="Enterprise-ready multi-tenant SaaS workspace and project delivery platform with tenant isolation, RBAC, invitations, task workflows, analytics, and subscription management." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+    <script>
+      // Ignore Vite HMR WebSocket connection errors in sandbox/preview container
+      window.addEventListener('unhandledrejection', function (e) {
+        if (
+          e.reason &&
+          ((typeof e.reason.message === 'string' &&
+            (e.reason.message.includes('WebSocket') || e.reason.message.includes('vite:ws'))) ||
+            (typeof e.reason.stack === 'string' &&
+              (e.reason.stack.includes('createWebSocketModuleRunnerTransport') ||
+                e.reason.stack.includes('@vite/client'))))
+        ) {
+          e.preventDefault();
+        }
+      });
+      window.addEventListener('error', function (e) {
+        if (
+          (e.message && (e.message.includes('WebSocket') || e.message.includes('vite:ws'))) ||
+          (e.filename && e.filename.includes('@vite/client'))
+        ) {
+          e.preventDefault();
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

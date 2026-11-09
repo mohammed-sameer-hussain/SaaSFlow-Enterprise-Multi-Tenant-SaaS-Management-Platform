@@ -1,0 +1,6 @@
+{
+  "name": "SaaSFlow",
+  "description": "Enterprise-ready multi-tenant SaaS workspace and project delivery platform with tenant isolation, RBAC, invitations, task workflows, analytics, and subscription management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
